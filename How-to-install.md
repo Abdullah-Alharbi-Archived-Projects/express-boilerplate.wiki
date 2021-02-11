@@ -11,3 +11,13 @@ $ npm install
 ```
 $ npm run dev
 ```
+
+* **run this command for production**
+```
+$ npm run prod
+```
+
+* **run this command if you want to run production configurations in development mode**
+```
+$ npm run prod:debug
+```
