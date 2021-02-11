@@ -32,7 +32,7 @@ module.exports = {
         },
 
         // you can override shared object
-        // for example change database to postgresql
+        // for example change database to postgreSQL
         client: "postgresql",
     },
 
