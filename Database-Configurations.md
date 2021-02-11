@@ -24,7 +24,6 @@ module.exports = {
         ...shared,
         debug: true, // this should only be enabled in development
 
-        // override shared object
         connection: {
             host: 'localhost',
             user: 'root',
@@ -32,6 +31,9 @@ module.exports = {
             database: '',
         },
 
+        // you can override shared object
+        // for example change database to postgresql
+        client: "postgresql",
     },
 
 
