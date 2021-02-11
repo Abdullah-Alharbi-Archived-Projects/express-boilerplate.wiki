@@ -1,4 +1,3 @@
-## Database configurations 
 the new configurations system allow you to override or add your own database configurations
 
 
