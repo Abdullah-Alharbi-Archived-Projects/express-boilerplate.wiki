@@ -6,6 +6,7 @@ Th new configuration system is amazing
 
 
 ### The new configurations structure
+in the root you will have `.env` file to configure everything within one place
 ```
 |-- database.js # all database configurations even knex configurations are here
 |-- eri.js # CLI related configurations
