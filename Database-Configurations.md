@@ -33,7 +33,7 @@ module.exports = {
 
         // you can override shared object
         // for example change database to postgreSQL
-        client: "postgresql",
+        client: "pg",
     },
 
 
@@ -79,5 +79,8 @@ module.exports = {
 
 
 ## Knex configurations
-[if you want to see all knex configurations click here](http://knexjs.org/#Installation-client)
+[knex configurations](http://knexjs.org/#Installation-client)
 
+
+## Supported databases
+[Knex supported databases](http://knexjs.org/#Installation-node)
