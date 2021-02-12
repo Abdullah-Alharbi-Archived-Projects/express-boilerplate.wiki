@@ -9,12 +9,12 @@ $ npm install
 ```
 * **run this command to start the development server**
 ```
-$ npm run dev
+$ npm run dev [?port=8001] # just add the port number and it will be used instead of the default one
 ```
 
 * **run this command for production**
 ```
-$ npm run prod
+$ npm run prod [?port=8001] # just add the port number and it will be used instead of the default one
 ```
 
 * **run this command if you want to run production configurations in development mode**
