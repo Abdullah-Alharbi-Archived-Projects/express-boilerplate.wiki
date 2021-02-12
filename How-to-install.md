@@ -14,10 +14,10 @@ $ npm run dev [?port=8001] # just add the port number and it will be used instea
 
 * **run this command for production**
 ```
-$ npm run prod [?port=8001] # just add the port number and it will be used instead of the default one
+$ npm run prod [?port=8001]
 ```
 
 * **run this command if you want to run production configurations in development mode**
 ```
-$ npm run prod:debug
+$ npm run prod:debug [?port=8001]
 ```
