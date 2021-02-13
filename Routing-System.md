@@ -57,3 +57,20 @@ module.exports = {
 };
 ```
 
+## Defaults 
+there are two defaults in the new routing system `GET` and `index`
+
+you can do the following in `GET` requests by default the system will set this as `GET`
+
+```
+module.exports = {
+    '/': 'home.index',
+}
+```
+
+you can also drop `index` and the final result will be
+```
+module.exports = {
+    '/': 'home', // the routing system will handle this by setting this as GET and the method `index`
+}
+```
