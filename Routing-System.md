@@ -11,7 +11,6 @@ module.exports = {
 ## example:
 
 ```
-// src/routes/ssr/home.route.js
 module.exports = {
     'GET /': 'home.index',
 };
