@@ -51,6 +51,7 @@ module.exports = {
     'GET /': 'users.index',
     'GET /create': 'users.create',
     'GET /profile/:id': 'users.profile',
+    'GET /search/:year/:month/:day': 'users.profile',
     'POST /': 'users.store',
 };
 ```
